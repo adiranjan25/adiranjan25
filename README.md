@@ -44,6 +44,7 @@ My research explores reliable streaming and lakehouse systems, data lineage and 
 
 **Selected journal articles and research preprints**
 
+- [Coordinating Governance and Reliability Controls in Cloud Data Streaming: A Factorial Simulation Study of Integrity, Silent Errors and Operating Cost](https://doi.org/10.1109/ACCESS.2026.3768220) — *IEEE Access*, December 25, 2026. DOI: 10.1109/ACCESS.2026.3768220.
 - [From Data Pipelines to Decision Pipelines: Engineering the Infrastructure for Agentic AI](https://www.worldwidejournals.com/international-journal-of-scientific-research-%28IJSR%29/article/from-data-pipelines-to-decision-pipelines-engineering-the-infrastructure-for-agentic-ai/NzE5NDM%3D/) — IJSR.
 - [Performance and Cost Optimization of Streaming ETL Pipelines Using AWS Glue](https://www.worldwidejournals.com/international-journal-of-scientific-research-%28IJSR%29/article/performance-and-cost-optimization-of-streaming-etl-pipelines-using-aws-glue/NzE5NDI%3D/) — IJSR.
 - [LLM-Assisted Reconstruction of Undocumented Pipeline Lineage](https://ssrn.com/abstract=7540718) — SSRN working paper.
