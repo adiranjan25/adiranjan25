@@ -17,6 +17,7 @@ I like to start with a reproducible failure, understand its root cause, and buil
 | Project | Contribution | What it addresses |
 | --- | --- | --- |
 | Apache Iceberg | [#18823](https://github.com/apache/iceberg/pull/18823) · [#19166](https://github.com/apache/iceberg/pull/19166) | Concurrent JDBC lock-table initialization in Flink, including backports to Flink 1.20 and 2.2. |
+| Apache Iceberg | [#19222](https://github.com/apache/iceberg/pull/19222) | Silent overflow when writing nanosecond timestamps through Flink 2.3. |
 | Apache Airflow | [#77101](https://github.com/apache/airflow/pull/77101) | Label-driven project CI workflow triggering. |
 | Apache Airflow | [#75923](https://github.com/apache/airflow/pull/75923) | Correct retry accounting for Spark Standalone driver status polling. |
 | Apache Airflow | [#76857](https://github.com/apache/airflow/pull/76857) | Async S3Hook bucket resolution from service configuration. |
@@ -29,7 +30,7 @@ The Iceberg concurrency fix was merged upstream and backported following a [main
 I'm exploring correctness and reliability improvements in several upstream projects:
 
 - **Apache Airflow:** [Dag metadata serialization](https://github.com/apache/airflow/pull/79881) and [streaming PostgreSQL COPY](https://github.com/apache/airflow/pull/77978).
-- **Apache Iceberg:** [numeric boundary correctness](https://github.com/apache/iceberg/pull/19045) and [Flink nanosecond timestamp overflow](https://github.com/apache/iceberg/pull/19222).
+- **Apache Iceberg:** [numeric literal conversion in Flink filter pushdown](https://github.com/apache/iceberg/pull/19103) and [ORC negated-predicate null semantics](https://github.com/apache/iceberg/pull/19197).
 - **Apache Spark:** [DataFrame comparison correctness](https://github.com/apache/spark/pull/60047).
 - **Delta Lake:** [Flink checkpoint recovery and target-table identity](https://github.com/delta-io/delta/pull/8615).
 - **dbt and MLCommons:** [ephemeral CTE alias collisions](https://github.com/dbt-labs/dbt/pull/17230), [Croissant metadata compatibility](https://github.com/mlcommons/croissant/pull/1100) and [MLPerf Storage audit tooling](https://github.com/mlcommons/storage/pull/897).
