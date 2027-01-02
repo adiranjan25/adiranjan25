@@ -22,6 +22,7 @@ I like to start with a reproducible failure, understand its root cause, and buil
 | Apache Airflow | [#75923](https://github.com/apache/airflow/pull/75923) | Correct retry accounting for Spark Standalone driver status polling. |
 | Apache Airflow | [#76857](https://github.com/apache/airflow/pull/76857) | Async S3Hook bucket resolution from service configuration. |
 | Apache Airflow | [#76855](https://github.com/apache/airflow/pull/76855) | Unintended stdout output in the async S3Hook decorator. |
+| Apache Spark | [#60015](https://github.com/apache/spark/pull/60015) · [#59981](https://github.com/apache/spark/pull/59981) | NaN propagation and named size aggregation in the pandas API on Spark (shown as Closed on GitHub; Spark merges outside the merge button). |
 
 The Iceberg concurrency fix was merged upstream and backported following a [maintainer request](https://github.com/apache/iceberg/pull/18823#issuecomment-7213058743).
 
